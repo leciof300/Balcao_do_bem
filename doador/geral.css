@@ -1,0 +1,99 @@
+/* ===== IMPORTAÇÃO DE FONTES E ÍCONES ===== */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+/* ===== RESET DE ESTILOS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== VARIÁVEIS GLOBAIS ===== */
+:root {
+    --fontenav: "Josefin Sans", sans-serif;
+    --fonteconteudo: "Josefin Slab", serif;
+    --cor-principal: #0E8785;
+    --cor-secundaria: #E7B923;
+    --cor-texto: #37343C;
+}
+
+html, body {
+    background-color: #EBEBEB;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: var(--fonteconteudo);
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0E878529;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    height: 60px;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header img {
+    width: 48px;
+    height: 48px;
+}
+
+header h1 {
+    font-family: var(--fontenav);
+    font-size: 24px;
+    color: var(--cor-secundaria);
+    font-weight: 300;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 90px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: var(--fontenav);
+    color: black;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: var(--cor-principal);
+}
+
+nav a.ativo {
+    color: var(--cor-principal);
+    font-weight: bold;
+    position: relative;
+}
+
+nav a.ativo::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--cor-secundaria);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: #0E878514;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}

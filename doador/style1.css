@@ -1,0 +1,274 @@
+/* ===== IMPORTAÇÃO DE FONTES ===== */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== VARIÁVEIS ===== */
+:root {
+    --fontnav: "Josefin Sans", sans-serif;
+    --fontconteudo: "Josefin Slab", serif;
+    --cor-principal: #0E8785;
+    --cor-secundaria: #E7B923;
+    --cor-texto: #37343C;
+    --fundo: #EBEBEB;
+}
+
+/* ===== BODY ===== */
+html, body {
+    width: 100%;
+    background-color: var(--fundo);
+    font-family: var(--fontconteudo);
+    overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    height: 70px;
+    background-color: rgba(14, 135, 133, 0.16);
+    position: relative;
+    z-index: 100;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+}
+
+header h1 {
+    font-family: var(--fontnav);
+    color: var(--cor-secundaria);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+/* ===== NAV HORIZONTAL ===== */
+header nav {
+    display: flex;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px; /* espaço horizontal entre os links */
+    flex-direction: row;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+header nav a:hover,
+header nav a.ativo {
+    color: var(--cor-principal);
+    font-weight: 700;
+}
+
+/* ===== MENU MOBILE ===== */
+#menu {
+    display: none;
+    font-size: 36px;
+    cursor: pointer;
+    color: var(--cor-secundaria);
+}
+
+@media (max-width: 768px) {
+    header nav {
+        position: absolute;
+        top: 70px;
+        left: -100%;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--cor-principal);
+        transition: left 0.3s ease-in-out;
+        padding: 20px;
+    }
+
+    header nav.aberto {
+        left: 0;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #menu {
+        display: block;
+    }
+}
+
+/* ================= CONTEÚDO ================= */
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 30px;
+}
+
+.paragrafo p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+/* Botões centralizados */
+.botaolateral {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.botao2 {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.doar, .ajuda, .mais {
+    height: 52px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    font-family: var(--fontconteudo);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.doar { background-color: #D3A76F; color: #fff; }
+.ajuda { background-color: #167271; color: #fff; }
+.mais { background-color: #fff; color: #D3A76F; border: 1px solid #167271; }
+
+/* ================= IMAGENS ================= */
+.imagens {
+    background-color: var(--fundo);
+    display: flex;
+}
+
+.imagens img {
+    max-width: 750px;
+    max-height: 350px;
+    /* display: block; */
+}
+
+/* ================= SOBRE ================= */
+#sobre {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+#sobre h2 {
+    color: var(--cor-principal);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#sobre p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 40px;
+    gap: 40px;
+    flex-wrap: wrap;
+    background-color: rgba(14, 135, 133, 0.08);
+}
+
+footer a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-family: var(--fontnav);
+}
+
+footer a img {
+    width: 25px;
+    height: 25px;
+}
+
+footer a p {
+    font-size: 16px;
+}
+
+#iniciativa {
+    font-family: var(--fontnav);
+    font-size: 16px;
+    color: var(--cor-texto);
+    font-weight: 800;
+}
+
+/* ================= RESPONSIVIDADE ================= */
+@media (min-width: 768px) {
+    .conteudo {
+        flex-direction: row;
+        gap: 50px;
+        justify-content: center;
+        align-items: flex-start;
+    }
+}
+
+/* ================= IMAGENS ================= */
+/* ================= IMAGENS ================= */
+.imagens {
+    background-color: var(--fundo);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.imagens img {
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    animation: moverHorizontal 35s linear infinite alternate; /* animação lateral */
+}
+
+/* Animação para mover as imagens lateralmente */
+@keyframes moverHorizontal {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-640%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}

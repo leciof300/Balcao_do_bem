@@ -1,0 +1,634 @@
+/* ===== IMPORTAÇÃO DE FONTES E ÍCONES ===== */
+/* Altere as URLs para importar fontes diferentes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+
+/* ===== RESET DE ESTILOS ===== */
+/* Remove estilos padrão do navegador para garantir consistência */
+* {
+    margin: 0;              /* Remove margens padrão do navegador */
+    padding: 0;             /* Remove preenchimentos internos padrão */
+    box-sizing: border-box; /* Faz com que largura/altura incluam padding e border */
+}
+
+/* ===== VARIÁVEIS GLOBAIS (CUSTOMIZAÇÃO FÁCIL) ===== */
+/* Altere os valores aqui para mudar fontes e cores em todo o site */
+:root {
+    --fontenav: "Josefin Sans", sans-serif; /* Fonte para navegação e textos mais finos */
+    --fonteconteudo: "Josefin Slab", serif; /* Fonte para conteúdo principal e títulos */
+    /* Adicione variáveis de cor aqui para facilitar a troca do tema */
+    /* Ex: --cor-principal: #0E8785; */
+}
+
+html, body {
+    background-color: #EBEBEB; /* Cor de fundo geral da página. Altere aqui. */
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #0E878529;  /* Cor de fundo do cabeçalho. O '29' no final define a transparência. */
+    display: flex;                  /* Layout flexível */
+    justify-content: space-between; /* Espaça logo e nav */
+    align-items: center;            /* Centraliza verticalmente */
+    padding: 0 30px;                /* Espaço interno horizontal */
+    height: 60px;                   /* Altura do header */
+}
+
+.logo-titulo {
+    display: flex;         /* Logo e título lado a lado */
+    align-items: center;   /* Centraliza verticalmente */
+    gap: 10px;             /* Espaço entre imagem e título */
+}
+
+header img {
+    width: 48px;          /* Largura da logo */
+    height: 48px;         /* Altura da logo */
+    margin-left: -15px;   /* Ajuste de posicionamento */
+}
+
+header h1 {
+    font-family: var(--fontenav); /* Fonte do título */
+    font-size: 24px;              /* Tamanho da fonte */
+    color: #E7B923;             /* Cor do título. Altere aqui. */
+    font-weight: 300;             /* Fonte fina */
+}
+
+nav ul {
+    list-style: none;     /* Remove marcadores da lista */
+    display: flex;        /* Itens lado a lado */
+    gap: 90px;            /* Espaço entre links */
+}
+
+nav a {
+    text-decoration: none;          /* Remove sublinhado */
+    font-family: var(--fontenav);   /* Fonte */
+    color: rgb(0, 0, 0);          /* Cor dos links da navegação. Altere aqui. */
+    font-size: 18px;                /* Tamanho do texto */
+}
+
+nav a:hover { /* Estilo quando o mouse passa por cima do link */
+    color: #0E8785;
+}
+
+nav a.ativo {
+  color: #0E8785;
+  font-weight: bold;
+  position: relative;
+}
+
+nav a.ativo::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #E7B923; /* Cor do sublinhado do item de menu ativo */
+}
+
+/* ================= CONTEÚDO PRINCIPAL ================= */
+.conteudo-principal {
+    display: flex;             /* Layout flexível */
+    justify-content: center;   /* Centraliza horizontalmente */
+    padding: 60px 100px;       /* Espaço interno */
+    background-color:white; /* Cor de fundo da área de conteúdo principal */
+}
+
+.texto-form {
+    display: flex;       /* Flex horizontal */
+    justify-content: space-between;  /* Espaço entre texto e formulário */
+    gap: 80px;     /* Espaço entre os lados */
+    width: 100%;   /* Ocupa toda largura disponível */
+}
+
+.texto-lado {
+    width: 50%;       /* Ocupa metade do container */
+    font-family: var(--fonteconteudo);  /* Fonte do conteúdo */
+    color: black;    /* Cor preta */
+    font-weight: 700;  /* Negrito */
+}
+
+.texto-lado h2 {
+    font-size: 50px;     /* Tamanho grande do título */
+    color: #0E8785;    /* Cor do título principal da seção. Altere aqui. */
+    margin-left: 140px;  /* Margem esquerda */
+}
+
+.texto-lado h3 {
+    font-family: var(--fonteconteudo);  /* Fonte do conteúdo */
+    font-size: 25px;           /* Subtítulo */
+    color: #E7B923;          /* Cor do subtítulo. Altere aqui. */
+    margin: 15px 0 35px 180px; /* Margens: top, right, bottom, left */
+}
+
+.texto-lado p {
+    font-size: 25px;    /* Tamanho do parágrafo */
+    line-height: 1.6;   /* Define o espaçamento entre as linhas do parágrafo */
+}
+
+/* ================= FORMULÁRIO ================= */
+label::before {
+  content: " *";             /* Asterisco indicando campo obrigatório */
+  color: red;              /* Cor do asterisco. Altere se desejar. */
+  font-weight: bold;         /* negrito */
+  margin-right: 5px;         /* espaço entre o asterisco e label */
+  vertical-align: middle;    /* alinha verticalmente com o texto */
+}
+
+.form-lado {
+    width: 50%;           /*largura do container do formulário*/
+    
+}
+
+/* ================= ETAPAS ================= */
+.etapas {
+    display: flex;      /* Layout horizontal */
+    justify-content: space-between;  /* Espaço entre etapas */
+    align-items: flex-start;    /* Alinha topo */
+    margin-bottom: 40px;        /* Espaço abaixo */
+    position: relative;         /* para a linha do progresso */  
+}
+
+.etapa {
+    display: flex;          /* Flex vertical */
+    flex-direction: column; /* Coluna */
+    align-items: center;    /* Centraliza horizontalmente */
+    position: relative;     /* Para pseudo-elementos */
+}
+
+.etapa .numero {
+    width: 50px;                    /* largura do círculo */
+    height: 50px;                   /* altura do círculo */
+    border-radius: 50%;             /* transforma em círculo */
+    border: 2.5px solid #E7B923;  /* Cor da borda do círculo da etapa (inativa) */
+    background-color: white;      /* fundo branco */
+    display: flex;                  /* permite usar flexbox dentro do círculo no numero*/
+    align-items: center;            /* centraliza verticalmente o número */
+    justify-content: center;        /* centraliza horizontalmente o número */
+    font-size: 30px;                /* tamanho do número */
+    font-weight: 400;                 /* número em negrito */
+    color: #0E8785;               /* Cor do número dentro do círculo (inativo) */
+    margin-bottom: 15px;            /* espaço abaixo do círculo */
+    transition: all 0.3s ease;      /* efeito suave para mudanças (hover, ativa, etc.) */
+}
+
+.etapa.ativa .numero {
+    background-color: #0E8785;   /* fundo ativo verde-azulado */
+    color: white;                /* número branco */
+    border-color: #0E8785;       /* borda da mesma cor do fundo */
+}
+
+/* .etapa.concluida .numero {
+    background-color: #0E8785; /* verde *//*
+    color: white;
+    border-color: #0E8785;
+    position: relative;
+} */
+
+/* Substitui o número pelo símbolo de check */
+.etapa.concluida .numero {
+  color: transparent !important;  /* Esconde número */
+  font-size: 0 !important;        /* Zero tamanho */
+  line-height: 0 !important;      /* Zero tamanho */
+  position: relative;             /* Necessário para check */
+  background-color: #0E8785;    /* Cor de fundo da etapa concluída */
+  border-color: #0E8785;        /* Cor da borda da etapa concluída */
+}
+
+/* Adiciona o símbolo de check (✔) dentro do círculo quando a etapa estiver concluída */
+.etapa.concluida .numero::before {
+    content: "✔";                   /* símbolo de check */
+    font-size: 24px;                /* Estilo do check */
+    font-weight: 700;               /* Estilo do check */
+    color: white;                 /* Cor do símbolo de check */
+    position: absolute;             /* Centraliza dentro do círculo */
+    top: 50%;                       /* Centraliza dentro do círculo */
+    left: 50%;                      /* Centraliza dentro do círculo */
+    transform: translate(-50%, -50%) scale(0); /* Começa invisível */
+    animation: checkAnim 0.20s ease forwards;  /* Animação */
+    pointer-events: none;  /* evita interferir em cliques */
+}
+
+/* Animação suave para o símbolo aparecer */
+@keyframes checkAnim {
+  to {
+     transform: translate(-50%, -50%) scale(1); /* Expande check */
+  }
+}
+
+.etapa .texto {
+    font-size: 25px;                  /* fonte */
+    text-align: center;               /* centraliza o texto */
+    color: #0E8785;                 /* Cor do texto abaixo do círculo da etapa */
+    font-family: var(--fonteconteudo); /* Texto das etapas */
+    font-weight: bold;                 /* Texto das etapas */
+}
+
+/* Linha curta conectando as etapas */
+.etapa:not(:last-child)::after {
+    content: '';                  /* cria um pseudo-elemento vazio, refere-se a um pseudo-elemento CSS que não possui conteúdo visível, sendo usado para criar um elemento artificial na página para estilização, em vez de exibir texto*/
+    position: absolute;        /* posiciona em relação à etapa atual */
+    top: 20px;                 /* metade da altura do círculo */
+    left: 100%;                /* começa do meio do círculo atual */
+    width: 110px;               /* comprimento da linha */
+    height: 2px;               /* espessura da linha */
+    background-color: #E7B923; /* Cor da linha que conecta as etapas (inativa) */
+    z-index: 0;                  /*garante que alinha fique atrás das bolinhas */
+}
+
+/* Quando a etapa atual for concluída, muda a cor da linha à frente */
+.etapa.concluida:not(:last-child)::after {
+    background-color: #0E8785; /* Cor da linha conectora quando a etapa está concluída */
+}
+
+/* ================= CAMPOS DO FORMULÁRIO ================= */
+
+.cadastro-form {
+    background-color: transparent; /* remove o fundo */
+    border-radius: 0;           /*remove cantos arredondados,se quiser */
+    padding: 0;              /* espaço interno ao redor dos elementos */
+    box-shadow: none;/* espaço interno ao redor dos elementos */
+}
+
+.cadastro-form fieldset {
+    border: none;            
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+.cadastro-form label {
+    font-family: var(--fontenav);
+    font-size: 16px;
+    color: #0E8785; /* Cor do texto da label (ex: "Nome", "Email") */
+}
+
+.cadastro-form input {
+    width: 100%;
+    padding: 12px 16px;
+    border:none;
+    border-bottom: 2px solid #0E8785; /* Cor da linha abaixo do campo de texto */
+    border-radius: 4px 4px 0 0;
+    background-color: #e2eded;
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 30px;           /* adiciona espaço entre os inputs */
+}
+
+.cadastro-form input:focus {
+  border-color: #0E8785;/* Cor da borda quando o campo está selecionado (em foco) */
+  box-shadow: 0 2px 6px rgba(14, 135, 133, 0.3);/* adiciona uma sombra suave ao redor do input */
+  outline: none;      /*marca a caixa que esta sendo Preenchida*/
+}
+
+
+.form-buttons {
+    display: flex;           /* usa Flexbox para organizar os botões em linha */
+    justify-content: space-between; /* separa os botões, um para esquerda e outro para direita */
+    margin-top: 50px;  /* espaço acima dos botões, em relação aos inputs */
+}
+
+.cancelar {
+    background-color: #E7B923;   /* Cor de fundo do botão "Cancelar". Altere aqui. */
+    border: none;                   /* remove a borda padrão do botão */
+    color: white;                 /* cor do texto */
+    font-size: 16px;                /* tamanho do texto */
+    padding: 10px 50px;             /* espaço interno: 10px vertical e 30px horizontal */
+    border-radius: 8px;                /* cantos arredondados do botão */
+    cursor: pointer;                /* cursor muda para mãozinha ao passar por cima */
+}
+
+
+.continuar {
+    background-color: #0E8785;  /* Cor de fundo do botão "Continuar". Altere aqui. */
+    border: none;                 /* remove a borda padrão */
+    color: white;               /* cor do texto */
+    font-size: 16px;              /* tamanho do texto */
+    padding: 10px 50px;           /* espaço interno */
+    border-radius: 8px;          /* cantos arredondados */
+    cursor: pointer;             /* cursor interativo */
+    display: inline-flex;       /* transforma o botão em flex container */
+    align-items: center;        /* alinha verticalmente círculo e texto */
+    gap: 10px;                  /* espaço entre o círculo e o texto */
+}
+
+/* ================= ERROS ================= */
+.error-msg { 
+    color: red;       /* Cor do texto das mensagens de erro de validação */
+    font-size: 14px;    /* tamanho do texto */
+    margin-top: 0px;     /* pequeno espaçamento acima da mensagem */
+    display: block;      /* ocupa toda a linha */
+   
+}
+
+/* ================= CÍRCULO SETA ================= */
+.circulo-seta {
+    background-color: #0E8785;   /* cor do círculo */
+    color: white;            /* cor da seta */
+    width: 25px;               /* tamanho do círculo */
+    height: 25px;                 /* tamanho do círculo */
+    border-radius: 50%;        /* deixa redondo */
+    border: 2px solid white; /* Cor da borda do círculo da seta */
+    font-size: 12px;           /* tamanho da seta */
+     display: flex;               /* necessário para centralizar o ícone */
+    justify-content: center;     /* centraliza horizontalmente */
+    align-items: center;         /* centraliza verticalmente */
+}
+
+/* ================= CAMPOS ================= */
+.cadastro-form .campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px; /* espaço entre os campos */
+  margin-top: 70px;
+}
+
+
+/* ===== ETAPA 2 - OPÇÕES DE DOAÇÃO ===== */
+
+.opcoes-doacao {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;                      /* espaço entre as opções */
+}
+
+.opcao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;           /* Fundo das opções de doação */
+  border: 2px solid #d1d1d1;        /* borda cinza leve */
+  border-radius: 10px;
+  padding: 15px 20px;                  /* espaço interno maior */
+  width: 100%;                   /* ocupa toda a largura disponível */
+  max-width: 700px;             /* limite de largura */
+  cursor: pointer;   
+  transition: 0.3s ease;
+  
+}
+/* Hover (quando passa o mouse por cima) */
+.opcao:hover {
+  border-color: #0E8785;
+  background-color: #f9f9f9;
+}
+.opcao.ativa {
+  background-color: #fffbe6; /* Cor de fundo da opção selecionada */
+  border-color: #E7B923; /* Cor da borda da opção selecionada */
+  box-shadow: 0 0 8px rgba(231, 185, 35, 0.3);
+}
+
+/* Ícone + texto */
+.icone-texto {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;                       /* espaço entre ícone e texto */
+}
+
+.icone-texto i {
+  font-size: 20px;          /* tamanho do ícone igual ao Figma */
+  color: #0E8785;         /* cor do ícone igual ao tema */
+  margin-top: 10px;          /* garante espaço fixo para o ícone */
+}
+
+.icone-texto h4 {
+  font-family: var(--fonteconteudo);
+  font-size: 22px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 2px 0 4px 0;
+}
+
+.icone-texto p {
+  font-family: var(--fonteconteudo);
+  font-size: 15px;
+  font-weight: 700;
+  color: black;
+  margin: 2px 0 0 0;
+  line-height: 1.4;
+}
+
+/* “Botão de rádio” à direita */
+.radio {
+  width: 18px;
+  height: 16px;
+  border: 2px solid #0E8785;
+  border-radius: 50%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.radio::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: #0E8785;   /* cor do preenchimento */
+  border-radius: 50%;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.9);
+  transition: 0.2s ease;
+}
+
+/* Quando selecionado */
+.opcao.ativa {
+  background-color: #fffbe6; /* Cor de fundo da opção ativa */
+  border-color: #E7B923;    /* Cor da borda da opção ativa */
+  box-shadow: 0 0 8px rgba(231, 185, 35, 0.3);
+}
+
+.opcao.ativa .radio::after {
+  opacity: 1; /* Torna o círculo interno do radio button visível */
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* ===== ETAPA 2 - Detalhes conforme seleção ===== */
+.detalhes-doacao {
+  margin-top: 40px;
+}
+
+.detalhes-doacao .detalhe {
+  display: none;
+  flex-direction: column;
+  gap: 15px;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.detalhes-doacao .detalhe.ativo {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ===== FOOTER ===== */
+footer {
+    width: 100%;
+    text-align: left;
+    padding: 10px 40px;
+    background-color: #0E878529; /* Cor de fundo do rodapé */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container a {
+    margin-right: 20px;
+    font-family: var(--fontenav);
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    color: rgb(114, 109, 109);
+}
+
+.creditos {
+    font-family: var(--fontenav);
+    font-size: 16px;
+    color: black;
+    
+}
+/* ===== ETAPAS DO FORMULÁRIO ===== */
+
+/* Esconde todas as etapas por padrão */
+.etapa-form {
+  display: none;
+}
+
+/* Mostra apenas a etapa atual */
+.etapa-form.ativa {
+  display: block;
+}
+
+/* ===== RESPONSIVIDADE (AJUSTES PARA DIFERENTES TAMANHOS DE TELA) ===== */
+
+/* Telas até 1024px (tablets e notebooks pequenos) */
+@media (max-width: 1024px) {
+  /* Ajusta o layout para uma única coluna */
+  .conteudo-principal {
+    flex-direction: column;
+    padding: 40px 30px;
+  }
+
+  .texto-form {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .texto-lado, .form-lado {
+    width: 100%;
+    max-width: 700px;
+  }
+
+  .texto-lado h2 {
+    font-size: 40px;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .texto-lado h3 {
+    margin: 10px 0 25px 0;
+    text-align: center;
+  }
+
+  .texto-lado p {
+    font-size: 20px;
+    text-align: justify;
+  }
+
+  nav ul {
+    gap: 40px;
+  }
+}
+
+/* Telas até 768px (celulares grandes) */
+@media (max-width: 768px) {
+  /* Ajusta o cabeçalho e o formulário para telas menores */
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .logo-titulo {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .etapas {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .etapa:not(:last-child)::after {
+    display: none;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+
+  .cancelar, .continuar {
+    width: 100%;
+  }
+
+  .cadastro-form input,
+  .cadastro-form textarea {
+    font-size: 15px;
+    padding: 10px 14px;
+  }
+
+  .campo {
+    width: 100%;
+  }
+
+  .texto-lado p {
+    font-size: 18px;
+  }
+}
+
+/* Telas até 480px (celulares pequenos) */
+@media (max-width: 480px) {
+  /* Ajustes finos de fonte e espaçamento para telas bem pequenas */
+  .conteudo-principal {
+    padding: 20px 15px;
+  }
+
+  .texto-lado h2 {
+    font-size: 32px;
+  }
+
+  .texto-lado h3 {
+    font-size: 20px;
+  }
+
+  .etapa .numero {
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+  }
+}

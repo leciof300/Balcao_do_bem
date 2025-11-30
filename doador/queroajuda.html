@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balcão do Bem - Quero Ajuda</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="mobile2.css" media="(min-width: 768px)">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+</head>
+<body>
+
+<header>
+    <div class="logo-titulo">
+        <img src="../imagens/balcao_logo.png" alt="Balcão do bem logo">
+        <h1>Balcão do bem</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="home.php" class="ativo">Home</a></li>
+          <li><a href="queroajuda.php">Quero ajuda</a></li>
+           <li><a href="querodoar.php">Quero ajuda</a></li>
+           <li><a href="sobrenos.php">Sobre nós</a></li>
+           
+            
+        </ul>
+    </nav>
+</header>
+
+<div class="conteudo">
+    <div class="guia">
+        <h1>Precisa de ajuda?</h1>
+        <h2>Cadastre-se e entraremos em <br> contato</h2>
+        <p>Neste cadastro você vai nos dizer do que precisa, assim podemos direcionar nossos esforços de maneira correta.</p>
+        <p>Nós ficaremos responsáveis em encontrar instituições ou indivíduos que possam doar.</p>
+        <p>Após conseguir o que é pedido, nós também entregaremos os materiais, alimentos ou mão de obra necessária.</p>
+    </div>
+
+    <div class="escolha">
+        <div class="caminho">
+            <h3>Necessidade</h3>
+            <h3>Seus dados</h3>
+            <h3>O que precisa</h3>
+        </div>
+
+        <div class="formulario">
+            <div class="opcao">
+                <label for="op1" class="opcconteudo" id="p1">
+                    Sou uma pessoa que precisa de ajuda
+                    <input type="radio" name="opcao" value="1" id="op1">
+                </label>
+            </div>
+            <div class="opcao">
+                <label for="op2" class="opcconteudo" id="p2">
+                    Minha família precisa de ajuda
+                    <input type="radio" name="opcao" value="2" id="op2">
+                </label>
+            </div>
+            <div class="opcao">
+                <label for="op3" class="opcconteudo" id="p3">
+                    Represento uma instituição
+                    <input type="radio" name="opcao" value="3" id="op3">
+                </label>
+            </div>
+        </div>
+
+        <div class="botoes">
+            <button id="botaoCancelar">Cancelar</button>
+            <button id="botaoContinuar">
+                <img src="../imagens/botao_icon.png" alt="ícone de continuação">
+                Continuar
+            </button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <a href="#">
+        <img src="../imagens/instagram_logo.png" alt="logo instagram">
+        <p>Instagram</p>
+    </a>
+    <a href="#">
+        <img src="../imagens/Facebook_logo.png" alt="logo facebook">
+        <p>Facebook</p>
+    </a>
+    <p id="iniciativa">Iniciativa FEEGO</p>
+</footer>
+
+<script src="script2.js"></script>
+
+</body>
+</html>

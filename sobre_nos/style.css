@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fontenav: "Josefin Sans", sans-serif;
+    --fonteconteudo: "Josefin Slab", serif;
+}
+
+body {
+    font-family: var(--fonteconteudo);
+    background-color: #fdfdfd;
+}
+
+header {
+    background-color: #0E878529;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 90px;
+}
+.logo-titulo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header img {
+    width: 48px;
+    height: 48px;
+}
+
+header h1 {
+    font-family: var(--fontenav);
+    font-size: 32px;
+    font-weight: 400;
+    color: #CDAB27;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul li a {
+    font-family: var(--fontenav);
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+nav ul li a.ativo {
+  text-decoration: underline;
+  text-decoration-color: #CDAB27;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    text-decoration-color: #CDAB27;
+}
+
+.titulo {
+    font-size: 100px;
+    color: #167271;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 70px;
+}
+
+.conteudo p {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: justify;
+    max-width: 1000px;
+}
+
+.imagens {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.imagens img {
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+}
+
+footer {
+    width: 100%;
+    text-align: left;
+    padding: 5px;
+    background-color: white;
+    bottom: 0;
+    left: 0;
+}
+
+footer a {
+    margin:0px;
+    font-family: var(--fontenav);
+    font-size: 18px;
+    color: rgb(11, 11, 11);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: rgb(116, 113, 113);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.footer-container a {
+  margin-right: 20px;
+  font-family: var(--fontenav);
+  font-size: 18px;
+  color: rgb(11, 11, 11);
+  text-decoration: none;
+}
+
+.footer-container a:hover {
+  color: rgb(114, 109, 109);
+}
+
+.creditos {
+  font-family: var(--fontenav);
+  font-size: 16px;
+  color: #000000;
+  margin-left: auto;
+  margin-bottom: 25px;
+}
+
+/* Responsivo *//*
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 10px;
+    }
+
+    .titulo {
+        font-size: 40px;
+    }
+
+    .conteudo p {
+        font-size: 22px;
+        padding: 0 10px;
+    }
+
+    .imagens {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+}*/

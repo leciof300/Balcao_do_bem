@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fontenav: "Josefin Sans", sans-serif;
+    --fonteconteudo: "Josefin Slab", serif;
+}
+
+body {
+    font-family: var(--fonteconteudo);
+    background-color: #fdfdfd;
+}
+
+header {
+    background-color: #0E878529;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    height: 90px;
+}
+.logo-titulo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header img {
+    width: 48px;
+    height: 48px;
+    margin-left: -15px;   /* Ajuste de posicionamento */
+}
+
+header h1 {
+    font-family: var(--fontenav); /* Fonte do título */
+    font-size: 24px;              /* Tamanho da fonte */
+    color: #E7B923;             /* Cor amarela */
+    font-weight: 400;             /* Fonte fina */
+}
+
+nav ul {
+    display: flex;
+    gap: 90px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;          /* Remove sublinhado */
+    font-family: var(--fontenav);   /* Fonte */
+    color: rgb(0, 0, 0);          /* Preto */
+    font-size: 18px;                /* Tamanho do texto */
+}
+
+
+
+
+.titulo {
+    font-size: 100px;
+    color: #167271;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 70px;
+}
+
+.conteudo p {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: justify;
+    max-width: 1000px;
+}
+
+.imagens {
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+    flex-wrap: wrap;
+}
+
+.imagens img {
+    width: 300px;
+    height: auto;
+    margin: 35px;
+    justify-content: center;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+    width: 100%;
+    text-align: left;
+    padding: 10px 40px;
+    background-color: #0E878529;
+}
+
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container a {
+    margin-right: 20px;
+    font-family: var(--fontenav);
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    color: rgb(114, 109, 109);
+}
+
+.creditos {
+    font-family: var(--fontenav);
+    font-size: 16px;
+    color: black;
+    
+}
+
+
+/* ===== MENU: ABA ATIVA ===== */
+nav a {
+  position: relative;
+  text-decoration: none;
+  font-family: var(--fontenav);
+  color: rgb(0, 0, 0);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+nav a.ativo {
+  color: #0E8785; /* mantém cor ativa igual ao hover */
+  font-weight: bold;
+}
+
+nav a.ativo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background-color: #E7B923; /* Sublinhado amarelo */
+  border-radius: 3px;
+  animation: underline 0.3s ease;
+}
+
+@keyframes underline {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* ========================= RESPONSIVIDADE ========================= */
+
+/* Tablets e notebooks pequenos (até 1024px) */
+@media (max-width: 1024px) {
+  nav ul {
+    gap: 50px;
+  }
+
+  .conteudo {
+    padding: 0 40px;
+  }
+
+  .conteudo p {
+    font-size: 24px;
+    max-width: 800px;
+  }
+
+  .titulo {
+    font-size: 80px;
+  }
+
+  .imagens img {
+    justify-content: center;
+    max-width: 400px;
+    height: auto;
+    margin: 20px;
+    
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
+
+/* Celulares grandes e tablets verticais (até 768px) */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 20px 0;
+    gap: 10px;
+  }
+
+  .logo-titulo {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header img {
+    margin-left: 0;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .titulo {
+    font-size: 60px;
+    margin: 15px 0;
+  }
+
+  .conteudo {
+    padding: 0 25px;
+  }
+
+  .conteudo p {
+    font-size: 20px;
+    text-align: justify;
+  }
+
+  .imagens img {
+    max-width: 300px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .footer-container a {
+    margin-right: 0;
+  }
+}
